@@ -1,4 +1,4 @@
-# Commerce Storefront Debugger
+# Adobe Commerce Storefront Events Debugger
 
 Real-time validation of Adobe Commerce Storefront Events (MSE SDK) directly inside Chrome DevTools. The debugger answers: *Will Product Recommendations / Live Search / Data Connection work correctly for this storefront?*
 
